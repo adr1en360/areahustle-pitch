@@ -10,7 +10,7 @@ export function SlideDemo() {
           initial={{ opacity: 0, scale: 0.3, rotateX: -15 }}
           whileInView={{ opacity: 1, scale: 1, rotateX: 0 }}
           viewport={{ once: false, amount: 0.4 }}
-          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] as const }}
         >
           <div className="flex items-center justify-center gap-6">
             <motion.div

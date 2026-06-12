@@ -10,7 +10,7 @@ const cardZoom3D = {
     rotateX: 0,
     rotateY: 0,
     z: 0,
-    transition: { duration: 0.85, delay: 0.3 + i * 0.18, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.85, delay: 0.3 + i * 0.18, ease: [0.22, 1, 0.36, 1] as const },
   }),
 };
 

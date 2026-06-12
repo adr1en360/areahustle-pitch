@@ -40,7 +40,7 @@ const tamCard = {
     scale: 1,
     rotateY: 0,
     z: 0,
-    transition: { duration: 0.8, delay: 0.3 + i * 0.2, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.8, delay: 0.3 + i * 0.2, ease: [0.22, 1, 0.36, 1] as const },
   }),
 };
 

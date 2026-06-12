@@ -45,7 +45,7 @@ function KineticHeadline() {
           }
           transition={{
             duration: 0.35,
-            ease: [0.22, 1, 0.36, 1],
+            ease: [0.22, 1, 0.36, 1] as const,
           }}
           style={{ transformOrigin: "left bottom" }}
         >
@@ -66,7 +66,7 @@ export function SlideHook() {
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: false, amount: 0.5 }}
-          transition={{ duration: 0.5, delay: 1.5, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.5, delay: 1.5, ease: [0.22, 1, 0.36, 1] as const }}
           className="pitch-body text-base sm:text-lg max-w-md mt-10 text-[#5f6368]"
         >
           A voice-first AI marketplace that turns everyday hustle into bankable proof.

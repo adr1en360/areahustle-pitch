@@ -7,7 +7,7 @@ const barReveal = {
   visible: (i: number) => ({
     opacity: 1,
     x: 0,
-    transition: { duration: 0.6, delay: 0.5 + i * 0.12, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.6, delay: 0.5 + i * 0.12, ease: [0.22, 1, 0.36, 1] as const },
   }),
 };
 
@@ -42,7 +42,7 @@ export function SlideAsk() {
           initial={{ opacity: 0, scale: 0.2, y: 40 }}
           whileInView={{ opacity: 1, scale: 1, y: 0 }}
           viewport={{ once: false, amount: 0.4 }}
-          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: 0.15 }}
+          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] as const, delay: 0.15 }}
           className="mb-4"
         >
           <span className="pitch-stat text-8xl sm:text-9xl md:text-[11rem]">$50K</span>
@@ -102,7 +102,7 @@ export function SlideAsk() {
                   initial={{ width: "0%" }}
                   whileInView={{ width: `${a.pct}%` }}
                   viewport={{ once: false, amount: 0.8 }}
-                  transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1], delay: 0.7 + i * 0.1 }}
+                  transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] as const, delay: 0.7 + i * 0.1 }}
                 />
               </div>
             </motion.div>

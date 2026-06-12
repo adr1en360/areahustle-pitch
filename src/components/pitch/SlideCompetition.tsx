@@ -8,7 +8,7 @@ const rowReveal = {
   visible: (i: number) => ({
     opacity: 1,
     x: 0,
-    transition: { duration: 0.5, delay: 0.3 + i * 0.08, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.5, delay: 0.3 + i * 0.08, ease: [0.22, 1, 0.36, 1] as const },
   }),
 };
 
@@ -16,7 +16,7 @@ const moatCardZoom = {
   hidden: { opacity: 0, scale: 0.2, rotateY: -20, z: -400 },
   visible: (i: number) => ({
     opacity: 1, scale: 1, rotateY: 0, z: 0,
-    transition: { duration: 0.8, delay: 1.2 + i * 0.15, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.8, delay: 1.2 + i * 0.15, ease: [0.22, 1, 0.36, 1] as const },
   }),
 };
 

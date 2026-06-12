@@ -8,7 +8,7 @@ const wordReveal = {
 };
 const wordItem = {
   hidden: { opacity: 0, y: 40, rotateX: -20 },
-  visible: { opacity: 1, y: 0, rotateX: 0, transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] } },
+  visible: { opacity: 1, y: 0, rotateX: 0, transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] as const } },
 };
 const cardZoom3D = {
   hidden: { opacity: 0, scale: 0.2, rotateY: -25, z: -300 },
@@ -17,7 +17,7 @@ const cardZoom3D = {
     scale: 1,
     rotateY: 0,
     z: 0,
-    transition: { duration: 0.8, delay: 0.8 + i * 0.15, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.8, delay: 0.8 + i * 0.15, ease: [0.22, 1, 0.36, 1] as const },
   }),
 };
 
