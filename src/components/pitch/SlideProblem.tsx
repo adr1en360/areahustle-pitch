@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { SlideShell } from "./SlideShell";
-import { Users, Landmark, TrendingDown, Home, AlertTriangle } from "lucide-react";
+import { Users, Landmark, TrendingDown, EyeOff, AlertCircle } from "lucide-react";
 
 /* ── 3D card entrance ── */
 const cardZoom = {
@@ -28,9 +28,9 @@ export function SlideProblem() {
           The Problem
         </motion.div>
 
-        {/* Two-column pain — icons + short phrases only */}
+        {/* Two-column pain — Financial Invisibility vs. Literacy & Friction */}
         <div className="grid md:grid-cols-2 gap-6 mb-8" style={{ perspective: 800 }}>
-          {/* Customer Pain */}
+          {/* Financial Invisibility */}
           <motion.div
             custom={0}
             variants={cardZoom}
@@ -40,18 +40,16 @@ export function SlideProblem() {
             className="pitch-float-card pitch-tilt p-6"
             style={{ transformStyle: "preserve-3d" }}
           >
-            <div className="pitch-icon pitch-icon--amber mb-3">
-              <Home className="w-4 h-4" />
+            <div className="pitch-icon pitch-icon--red mb-3">
+              <EyeOff className="w-4 h-4" />
             </div>
-            <h3 className="text-lg font-bold text-[#1a1a1a] mb-3">Customers</h3>
-            <div className="text-sm text-[#5f6368] space-y-1.5">
-              <p>Unverified WhatsApp referrals</p>
-              <p>Cash-only = zero recourse</p>
-              <p>₦20K–₦50K/month on unreliable services</p>
+            <h3 className="text-lg font-bold text-[#1a1a1a] mb-3">Financial Invisibility</h3>
+            <div className="text-sm text-[#5f6368] leading-relaxed">
+              <p>Millions of skilled informal workers (artisans, mechanics, handymen) operate in cash with no bank footprint, excluded from micro-lending and tool financing.</p>
             </div>
           </motion.div>
 
-          {/* Hustler Pain */}
+          {/* Literacy & Friction */}
           <motion.div
             custom={1}
             variants={cardZoom}
@@ -61,14 +59,12 @@ export function SlideProblem() {
             className="pitch-float-card pitch-tilt p-6"
             style={{ transformStyle: "preserve-3d" }}
           >
-            <div className="pitch-icon pitch-icon--red mb-3">
-              <AlertTriangle className="w-4 h-4" />
+            <div className="pitch-icon pitch-icon--amber mb-3">
+              <AlertCircle className="w-4 h-4" />
             </div>
-            <h3 className="text-lg font-bold text-[#1a1a1a] mb-3">Hustlers</h3>
-            <div className="text-sm text-[#5f6368] space-y-1.5">
-              <p><span className="font-semibold text-[#1a1a1a]">5.58M</span> informal workers in Lagos</p>
-              <p>70% earn ₦50K–₦120K/month</p>
-              <p>Zero financial history &rarr; no credit access</p>
+            <h3 className="text-lg font-bold text-[#1a1a1a] mb-3">Literacy & Friction</h3>
+            <div className="text-sm text-[#5f6368] leading-relaxed">
+              <p>Traditional gig platforms are text-heavy and complex, creating steep digital-literacy barriers for offline talent.</p>
             </div>
           </motion.div>
         </div>
